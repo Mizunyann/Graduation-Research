@@ -1,0 +1,10 @@
+{
+  "zeisyu": {
+    "file": "zeisyu.xls",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/tax_policy/summary/condition/zeisyu.xls",
+    "fetched_at": "2026-11-17T10:35:22+09:00",
+    "sha256": "e4e77786bad43ee5ebb27c7b21b36040039e5899b4d63db4e17ca25be638febb",
+    "version": "令和7年度決算まで"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "outstanding": {
+    "file": "outstanding.csv",
+    "how": "manual",
+    "url": "https://www.mof.go.jp/jgbs/reference/appendix/zandaka04.pdf",
+    "fetched_at": "2026-11-17T10:35:24+09:00",
+    "sha256": "bcdd98d3b01d11832f0c3f2a4c4ac575c56756d1d2e723f7f793c83be1a3d86c",
+    "version": "令和8年3月末"
+  },
+  "zandaka04": {
+    "file": "zandaka04.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/reference/appendix/zandaka04.pdf",
+    "fetched_at": "2026-11-17T10:35:24+09:00",
+    "sha256": "ab6406f5c2e9daeb2873406b48f5b37f7e68dd4f966e54786d381db22abfa8bc",
+    "version": "令和8年3月末"
+  }
+}

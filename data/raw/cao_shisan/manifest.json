@@ -1,0 +1,10 @@
+{
+  "keisuuhyo": {
+    "file": "keisuuhyo.xlsx",
+    "how": "auto",
+    "url": "https://www5.cao.go.jp/keizai2/keizai-syakai/shisan/keisuuhyo.xlsx",
+    "fetched_at": "2026-11-17T10:35:18+09:00",
+    "sha256": "eb45004885411574edc94b5ac5b7dabe127a63b73bbb63a4a130e64b7e01e4c5",
+    "version": "2026年7月30日"
+  }
+}

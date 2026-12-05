@@ -1,0 +1,42 @@
+{
+  "CHN": {
+    "file": "CHN.csv",
+    "how": "auto",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA/Q.Y.CHN.S1.S1.B1GQ._Z._Z._Z.PC.L.GY+G1.T0102?format=csvfile",
+    "fetched_at": "2026-11-17T10:35:00+09:00",
+    "sha256": "4ffe7e8a2de12b46107cefa3b2b162feebd4cafd0337dd4882504f565cc29fd4",
+    "version": null
+  },
+  "GBR": {
+    "file": "GBR.csv",
+    "how": "auto",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA/Q.Y.GBR.S1.S1.B1GQ._Z._Z._Z.XDC.LR.LA.T0102?format=csvfile",
+    "fetched_at": "2026-11-17T10:34:57+09:00",
+    "sha256": "bbf1fbe5874b393d9c6c5df25e7738a443daf207fd4e830b76919ff11ac6ac3f",
+    "version": null
+  },
+  "IDN": {
+    "file": "IDN.csv",
+    "how": "auto",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA/Q.Y.IDN.S1.S1.B1GQ._Z._Z._Z.XDC.LR.LA.T0102?format=csvfile",
+    "fetched_at": "2026-11-17T10:34:59+09:00",
+    "sha256": "fe56026cda1e5ad864b3715c79a54a5ea65b5b353820fcb99ec73ec1323f5335",
+    "version": null
+  },
+  "KOR": {
+    "file": "KOR.csv",
+    "how": "auto",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA/Q.Y.KOR.S1.S1.B1GQ._Z._Z._Z.XDC.LR.LA.T0102?format=csvfile",
+    "fetched_at": "2026-11-17T10:34:58+09:00",
+    "sha256": "5a16c49bdd776ee89810648481162fbabf056595f64e1334c1829036851dcdd6",
+    "version": null
+  },
+  "USA": {
+    "file": "USA.csv",
+    "how": "auto",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA/Q.Y.USA.S1.S1.B1GQ._Z._Z._Z.XDC.LR.LA.T0102?format=csvfile",
+    "fetched_at": "2026-11-17T10:34:56+09:00",
+    "sha256": "2295fc74a11bf0bb4992ca7c97080f427a1ae9c1c8b5221cbb1fb19daf06140f",
+    "version": null
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ust10y": {
+    "file": "H15.csv",
+    "how": "auto",
+    "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&filetype=csv&label=include&layout=seriescolumn&type=package",
+    "fetched_at": "2026-11-17T10:34:53+09:00",
+    "sha256": "c021a0685df3fdb1c037ca597884fc856c796e1538c0798466d1dda15ece0ab7",
+    "version": null
+  }
+}

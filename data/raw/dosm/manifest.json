@@ -1,0 +1,10 @@
+{
+  "gdp": {
+    "file": "gdp_qtr_real_sa.csv",
+    "how": "auto",
+    "url": "https://storage.dosm.gov.my/gdp/gdp_qtr_real_sa.csv",
+    "fetched_at": "2026-11-17T10:35:09+09:00",
+    "sha256": "b12e8777e737584d37b9e11c3bd2460ab0c38b8f8751ac412668ccab2ac61b57",
+    "version": null
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "cpi": {
+    "file": "cpi.csv",
+    "how": "auto",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040482943&fileKind=1",
+    "fetched_at": "2026-11-17T10:34:47+09:00",
+    "sha256": "29b63b7aa5cba598b6ab9d7fff839094a5068004bcd571afd20344e14e847c41",
+    "version": "2025年基準"
+  },
+  "cpi_sa": {
+    "file": "cpi_sa.csv",
+    "how": "auto",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040482947&fileKind=1",
+    "fetched_at": "2026-11-17T10:34:48+09:00",
+    "sha256": "ceb915db4eb21f0331025e84d27e6074481257c7f5d74d0b48869d677fa43fa7",
+    "version": "2025年基準"
+  }
+}

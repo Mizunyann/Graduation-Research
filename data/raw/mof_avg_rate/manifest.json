@@ -1,0 +1,18 @@
+{
+  "rate": {
+    "file": "rate.csv",
+    "how": "manual",
+    "url": "https://www.mof.go.jp/jgbs/reference/appendix/zandaka05.pdf",
+    "fetched_at": "2026-11-17T10:35:24+09:00",
+    "sha256": "e9e6ac8f61a25664e29b983a9d14650b5ab8490a784bf967cfe60524a78723a9",
+    "version": "令和7年度末まで"
+  },
+  "zandaka05": {
+    "file": "zandaka05.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/reference/appendix/zandaka05.pdf",
+    "fetched_at": "2026-11-17T10:35:24+09:00",
+    "sha256": "1baf8f1b59029effde07ebde00c6afd7a277f1c7a0213e1381c646c86d6cddfd",
+    "version": "令和7年度末まで"
+  }
+}

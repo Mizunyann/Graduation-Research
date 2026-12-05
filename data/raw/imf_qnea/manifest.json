@@ -1,0 +1,18 @@
+{
+  "PHL": {
+    "file": "PHL.json",
+    "how": "auto",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/QNEA/+/PHL.B1GQ.Q.NSA.XDC.Q",
+    "fetched_at": "2026-11-17T10:35:07+09:00",
+    "sha256": "4dc3465df47bfbb81359998fffe9fdacc8cefb35a3d4a54cfc0d1d2a2b1cc3c2",
+    "version": null
+  },
+  "THA": {
+    "file": "THA.json",
+    "how": "auto",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.STA/QNEA/+/THA.B1GQ.Q.SA.XDC.Q",
+    "fetched_at": "2026-11-17T10:35:08+09:00",
+    "sha256": "6577f1f28ff64c721387998f9b24e2b0cc02c4ff1f256c5a0aeec00f3b5c3e0d",
+    "version": null
+  }
+}

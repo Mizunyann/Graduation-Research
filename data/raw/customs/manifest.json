@@ -1,0 +1,90 @@
+{
+  "d41ca": {
+    "file": "d41ca.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d41ca.csv",
+    "fetched_at": "2026-11-17T10:34:53+09:00",
+    "sha256": "1df21a07a58d4a9fa5475add3f94b8c9420e46e52813c36e0113421c66b316c6",
+    "version": "2025年まで"
+  },
+  "d42ca001": {
+    "file": "d42ca001.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca001.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "de1953e6e3a6c505ade05fabc2ef620e68f43c3f5d41f605be3910a5212316a1",
+    "version": "2025年まで"
+  },
+  "d42ca002": {
+    "file": "d42ca002.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca002.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "0a77809a845258934f6eded9794ad39416f8c682e0da369d0f9a9baffa6dacf2",
+    "version": "2025年まで"
+  },
+  "d42ca003": {
+    "file": "d42ca003.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca003.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "32ae172dc8afa65b9749e56cfb13bf06a0cd611f9a6e2753e294bfc563c0d889",
+    "version": "2025年まで"
+  },
+  "d42ca004": {
+    "file": "d42ca004.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca004.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "dbc0bc1db5a00a0d3e48f203ba3f39279795e6da9803992e096a8bf1e23a849b",
+    "version": "2025年まで"
+  },
+  "d42ca005": {
+    "file": "d42ca005.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca005.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "ccd48dd822ab5ff90719999681141a0c8b29d51736d1868c7713c331c174bbca",
+    "version": "2025年まで"
+  },
+  "d42ca006": {
+    "file": "d42ca006.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca006.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "8f42ccc139d69b4c360287399dbaa18ed05e6649a3f49cd033cc9eab37f8c76d",
+    "version": "2025年まで"
+  },
+  "d42ca007": {
+    "file": "d42ca007.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca007.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "67174127e919b9481c6ac4efbfc7730d79c091cf051d841876c8bc9c1e920876",
+    "version": "2025年まで"
+  },
+  "d42ca008": {
+    "file": "d42ca008.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca008.csv",
+    "fetched_at": "2026-11-17T10:34:54+09:00",
+    "sha256": "31c27867ee8a9457ad9a329cd71bef5bddff358f82078df50b188dd18d64affd",
+    "version": "2025年まで"
+  },
+  "d42ca009": {
+    "file": "d42ca009.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d42ca009.csv",
+    "fetched_at": "2026-11-17T10:34:55+09:00",
+    "sha256": "60f56bd492e7dcc1494fc7d77ab14f734e99e36115e06f81c3e596b3a044e395",
+    "version": "2025年まで"
+  },
+  "d61ma": {
+    "file": "d61ma.csv",
+    "how": "auto",
+    "url": "https://www.customs.go.jp/toukei/suii/html/data/d61ma.csv",
+    "fetched_at": "2026-11-17T10:34:55+09:00",
+    "sha256": "e072f1689fa7dabb08a54fad90aecd9fb1be82dbc4160b445524ae61968f5ef3",
+    "version": null
+  }
+}

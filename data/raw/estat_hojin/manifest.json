@@ -1,0 +1,10 @@
+{
+  "capex": {
+    "file": "capex.json",
+    "how": "auto",
+    "url": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsData?statsDataId=0003060191&cdCat01=040%2C225&cdCat02=115%2C119%2C154%2C121%2C124%2C122%2C145%2C125%2C135%2C142%2C133&cdCat03=26",
+    "fetched_at": "2026-11-17T20:20:30+09:00",
+    "sha256": "3ce8f4ec72fd3bbf9bdd26bac56c0b5062236001402f29ccd20a0b03dfb35406",
+    "version": null
+  }
+}

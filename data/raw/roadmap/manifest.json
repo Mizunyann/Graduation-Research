@@ -1,0 +1,18 @@
+{
+  "investment": {
+    "file": "investment.csv",
+    "how": "manual",
+    "url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf",
+    "fetched_at": "2026-11-17T10:35:19+09:00",
+    "sha256": "26c6f25a84715302e74d5b843cb7094e3eff09e222d690186e050f7a9314a5d8",
+    "version": "2026年7月21日"
+  },
+  "rm2026": {
+    "file": "rm2026.pdf",
+    "how": "auto",
+    "url": "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf",
+    "fetched_at": "2026-11-17T10:35:19+09:00",
+    "sha256": "42e42eab08140388826cb2d86fa2a218c5550b64ffb9ea380e560c6d77875050",
+    "version": "2026年7月21日"
+  }
+}

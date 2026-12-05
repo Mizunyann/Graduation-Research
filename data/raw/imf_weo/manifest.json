@@ -1,0 +1,18 @@
+{
+  "apsp": {
+    "file": "apsp.json",
+    "how": "auto",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/G001.POILAPSP.A?attributes=all",
+    "fetched_at": "2026-11-17T10:35:12+09:00",
+    "sha256": "a5b2b614da1c7d07a31ed134d1fa8d5100a98f58939f2eb4792f5282683fa79e",
+    "version": "2026年10月版"
+  },
+  "gdp": {
+    "file": "gdp.json",
+    "how": "auto",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/USA+CHN+G998+GBR+KOR+TWN+THA+SGP+MYS+VNM+IDN+PHL.NGDP_RPCH.A?attributes=all",
+    "fetched_at": "2026-11-17T10:35:11+09:00",
+    "sha256": "959c1bc19183b66bbec045d5952ec404ecb8a484891ae95db5b6c6d5522be6cb",
+    "version": "2026年10月版"
+  }
+}

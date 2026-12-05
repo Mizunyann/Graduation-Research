@@ -1,0 +1,10 @@
+{
+  "jgbcm_all": {
+    "file": "jgbcm_all.csv",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/data/jgbcm_all.csv",
+    "fetched_at": "2026-11-17T10:34:53+09:00",
+    "sha256": "e67093f51a7afa931aa949f721ce47637f7def539d45b7785403b6e6dafde7fb",
+    "version": null
+  }
+}

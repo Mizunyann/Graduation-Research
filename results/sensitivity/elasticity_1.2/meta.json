@@ -1,0 +1,38 @@
+{
+  "fit_sha256": "d6ff01e5577bfe4da02c7c62ee4426282e1eb98fa957f1e402529867f8f3ec6c",
+  "case": "elasticity_1.2",
+  "description": "税収弾性値を替えた場合",
+  "changed": {
+    "e": 1.2,
+    "e0": 1.3549594321117944,
+    "e1": -0.15495943211179447,
+    "tax_to_gdp": 0.1252065092887369
+  },
+  "options": {
+    "replace_debt_b": true,
+    "clip_in_var": true,
+    "same_holdings_as_a": false
+  },
+  "elasticity": {
+    "e0": 1.3549594321117944,
+    "e1": -0.15495943211179447,
+    "tax_to_gdp": 0.1252065092887369
+  },
+  "interest_base": {
+    "average_rate": 1.016942145546513,
+    "refinancing_share": 0.08654061350825008,
+    "current_account_ratio": 0.8830689455297156,
+    "bills": 135.499,
+    "fiscal_loans": 119.36240000000001,
+    "fx_reserves": 176.881533,
+    "exchange_rate": 68.40666666666667,
+    "fx_yield": 2.4299999999999997,
+    "holdings_floor": 85.15646342786125
+  },
+  "inputs": {
+    "model.csv": "e814886563efc5510b7a58d0ec15826d2aa8fa2ee330e7334a699caa8bbc6e10",
+    "treatment.csv": "e049891def97dab85d72bfd7dfd9ff6f77fcd1d5362c47dcff43cdc970d459a8",
+    "exogenous.csv": "89ad5d7fa4241d53870d5ee8dc978a7cbad5f5711a080bd9df4af835c1db6f0b",
+    "tax_elasticity.json": "205ea8337a0d1d1f2507bde5cdf24a7fb8091dc8f4381c19c02f37b766739232"
+  }
+}

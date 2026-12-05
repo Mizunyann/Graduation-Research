@@ -1,0 +1,42 @@
+{
+  "BS01": {
+    "file": "BS01.csv",
+    "how": "auto",
+    "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=jp&db=BS01&code=MABJML11%2CMABJML1",
+    "fetched_at": "2026-11-26T18:23:00+09:00",
+    "sha256": "488293179a38edf46d90559321dda2b0c702b058a8c867ac2a494da417814086",
+    "version": null
+  },
+  "FM02": {
+    "file": "FM02.csv",
+    "how": "auto",
+    "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=jp&db=FM02&code=STRACLUCON",
+    "fetched_at": "2026-11-17T10:34:40+09:00",
+    "sha256": "91da4fb8f3ca87dff28e4e8fa58ae1455d9ce1b88367c90a129b7c45a64af6b4",
+    "version": null
+  },
+  "FM08": {
+    "file": "FM08.csv",
+    "how": "auto",
+    "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=jp&db=FM08&code=FXERM07%2CFXERM08",
+    "fetched_at": "2026-11-17T10:34:46+09:00",
+    "sha256": "235981acdd7d05e3bef35f03fb19227f79cb43a8cb47a56bd3301ff29f5a6b35",
+    "version": null
+  },
+  "FM09": {
+    "file": "FM09.csv",
+    "how": "auto",
+    "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=jp&db=FM09&code=FX180110001",
+    "fetched_at": "2026-11-17T10:34:41+09:00",
+    "sha256": "66c5ab40b48da14484429f9eae334a5efc634c4ce0d8f7f1a3850c52b229d5ee",
+    "version": null
+  },
+  "PF02": {
+    "file": "PF02.csv",
+    "how": "auto",
+    "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=jp&db=PF02&code=PFGD1%2CPFGD11%2CPFGD%4001%2CPFGD18%2CPFGD19%2CPFGD220%2CPFGD221%2CPFGD%4004",
+    "fetched_at": "2026-11-17T10:34:38+09:00",
+    "sha256": "19bdf7218aae82c269390aff586bcb0d643f83c2da6a1718d7220e8c5bc95310",
+    "version": null
+  }
+}

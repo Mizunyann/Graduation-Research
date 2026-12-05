@@ -1,0 +1,42 @@
+{
+  "DE": {
+    "file": "DE.csv",
+    "how": "auto",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/namq_10_gdp/Q.CLV20_MEUR.SCA.B1GQ.DE?format=SDMX-CSV",
+    "fetched_at": "2026-11-17T21:48:30+09:00",
+    "sha256": "79f1e584b2456c726778e5cb638611a49f785ff82bd0e37a4c792813b931abf3",
+    "version": null
+  },
+  "EU27": {
+    "file": "EU27.csv",
+    "how": "auto",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/namq_10_gdp/Q.CLV20_MEUR.SCA.B1GQ.EU27_2020?format=SDMX-CSV",
+    "fetched_at": "2026-11-17T10:35:05+09:00",
+    "sha256": "cba8fcc3948f88f7e31316faf556e9ff5ef5af86c0248d00c6f8bbeac5f2cb01",
+    "version": null
+  },
+  "FI": {
+    "file": "FI.csv",
+    "how": "auto",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/namq_10_gdp/Q.CLV20_MEUR.SCA.B1GQ.FI?format=SDMX-CSV",
+    "fetched_at": "2026-11-17T21:48:32+09:00",
+    "sha256": "09d9d80ba7202596551d19cf65e16d8af733319456b7f20436c9ee6a114a14f6",
+    "version": null
+  },
+  "FR": {
+    "file": "FR.csv",
+    "how": "auto",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/namq_10_gdp/Q.CLV20_MEUR.SCA.B1GQ.FR?format=SDMX-CSV",
+    "fetched_at": "2026-11-17T21:48:31+09:00",
+    "sha256": "d2056c65ac92dade7a5cf99872c88b77c788a74a91455a259011d6a6ef4c2f44",
+    "version": null
+  },
+  "SE": {
+    "file": "SE.csv",
+    "how": "auto",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/namq_10_gdp/Q.CLV20_MEUR.SCA.B1GQ.SE?format=SDMX-CSV",
+    "fetched_at": "2026-11-17T21:48:33+09:00",
+    "sha256": "00f689991fc18dc369bf33c79c329745b3736e8a5f21617a827934f0fdf8320b",
+    "version": null
+  }
+}

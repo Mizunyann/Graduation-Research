@@ -1,0 +1,2 @@
+period_kind,p,q_g,lam,theta,origin,target_accept,tune,draws,max_rhat,min_ess_bulk,min_ess_tail,divergences,max_depth_share,seconds,fingerprint
+selection,1,0,0.05,0.25,2016Q4,0.8,1000,3000,1.0108783815317985,804.1337911026442,1321.6304587241264,0,0.0,23.601965816000302,256a720d91487d80

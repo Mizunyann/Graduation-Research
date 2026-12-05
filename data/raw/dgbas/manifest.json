@@ -1,0 +1,10 @@
+{
+  "gdp": {
+    "file": "webdata2008saar(060a).xlsx",
+    "how": "auto",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10320/2667/webdata2008saar(060a).xlsx",
+    "fetched_at": "2026-11-17T10:35:09+09:00",
+    "sha256": "57d138d9f826a597828352429b4125ecfaee88ae4cedd0a11e4c15910605d9b7",
+    "version": "060a"
+  }
+}

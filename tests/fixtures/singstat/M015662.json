@@ -1,0 +1,108 @@
+{
+ "Data": {
+  "theme": "Economy & Prices",
+  "subject": "National Accounts",
+  "topic": "Gross Domestic Product (GDP)",
+  "id": "M015662",
+  "groupTitle": "Gross Domestic Product In Chained (2015) Dollars, By Industry (SSIC 2020)",
+  "title": "Gross Domestic Product In Chained (2015) Dollars, By Industry (SSIC 2020), Quarterly, Seasonally Adjusted",
+  "frequency": "Quarterly",
+  "adjustmentType": "Seasonally Adjusted",
+  "datasource": "SINGAPORE DEPARTMENT OF STATISTICS",
+  "footnote": "Disaggregated chain-linked data generally do not add up to the total.",
+  "generatedBy": "SingStat Table Builder",
+  "dataLastUpdated": "11/08/2026",
+  "dateGenerated": "17/11/2026",
+  "offset": null,
+  "limit": "5000",
+  "sortBy": null,
+  "timeFilter": null,
+  "between": null,
+  "search": null,
+  "row": [
+   {
+    "seriesNo": "1",
+    "rowText": "GDP In Chained (2015) Dollars",
+    "uoM": "Million Dollars",
+    "footnote": "",
+    "columns": [
+     {
+      "key": "1975 1Q",
+      "value": "7546"
+     },
+     {
+      "key": "1975 2Q",
+      "value": "7681.5"
+     },
+     {
+      "key": "1975 3Q",
+      "value": "7836.6"
+     },
+     {
+      "key": "1975 4Q",
+      "value": "7948.1"
+     },
+     {
+      "key": "1976 1Q",
+      "value": "8169.7"
+     },
+     {
+      "key": "1976 2Q",
+      "value": "8247.1"
+     },
+     {
+      "key": "1976 3Q",
+      "value": "8408.2"
+     },
+     {
+      "key": "1976 4Q",
+      "value": "8496.3"
+     }
+    ]
+   },
+   {
+    "seriesNo": "1.1",
+    "rowText": "Goods Producing Industries",
+    "uoM": "Million Dollars",
+    "footnote": "",
+    "columns": [
+     {
+      "key": "1975 1Q",
+      "value": "2207.7"
+     },
+     {
+      "key": "1975 2Q",
+      "value": "2235.7"
+     },
+     {
+      "key": "1975 3Q",
+      "value": "2402.7"
+     },
+     {
+      "key": "1975 4Q",
+      "value": "2474.2"
+     },
+     {
+      "key": "1976 1Q",
+      "value": "2555.3"
+     },
+     {
+      "key": "1976 2Q",
+      "value": "2566.3"
+     },
+     {
+      "key": "1976 3Q",
+      "value": "2626.7"
+     },
+     {
+      "key": "1976 4Q",
+      "value": "2613.2"
+     }
+    ]
+   }
+  ]
+ },
+ "DataCount": 1,
+ "StatusCode": 200,
+ "Message": ""
+}

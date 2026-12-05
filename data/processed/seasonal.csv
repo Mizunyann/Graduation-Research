@@ -1,0 +1,17 @@
+variable,seasonal,qs_pvalue,adjusted,arima_model,log_transform,outliers
+real_gdp,公表されている季節調整済みの系列を用いる,,False,,,
+jgb10y,かけない,,False,,,
+debt,QS検定(有意水準5%)で季節による動きがあるときだけかける,0.0088,True,(0 1 0)(1 0 1),False,LS2003.2 LS2020.2 LS2020.3
+strategic_capex,自分でかける(X-13ARIMA-SEATS),0.0,True,(1 1 0)(0 1 1),True,
+boj_share,QS検定(有意水準5%)で季節による動きがあるときだけかける,0.0,True,(1 1 1)(1 0 0),False,LS1999.4
+policy_rate,かけない,,False,,,
+cpi,自分でかける(X-13ARIMA-SEATS),0.0,True,(1 1 0)(0 1 1),True,LS1997.2 AO2008.3 LS2014.2 AO2021.1
+gdp_deflator,公表されている季節調整済みの系列を用いる,,False,,,
+neer,かけない,,False,,,
+ust10y,かけない,,False,,,
+oil,かけない,,False,,,
+foreign_gdp,構成要素ごとに季節調整済み(公表値か自分でかけた値),,False,,,
+foreign_gdp:PHL,自分でかける(X-13ARIMA-SEATS),0.0,True,(1 1 1)(0 1 0),True,LS1998.1 LS2009.1 AO2020.1 LS2020.2 LS2020.3
+foreign_gdp:CHN,自分でかける(X-13ARIMA-SEATS),0.0,True,(0 1 1)(0 1 0),True,
+industry_spending,かけない,,False,,,
+public_investment,公表されている季節調整済みの系列を用いる,,False,,,

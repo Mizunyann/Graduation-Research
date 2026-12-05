@@ -1,0 +1,34 @@
+{
+  "def-qk": {
+    "file": "def-qk.csv",
+    "how": "auto",
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe262_2/tables/def-qk2622.csv",
+    "fetched_at": "2026-11-17T10:34:47+09:00",
+    "sha256": "bda86ee729d195c47df7bd9bb6746ec8a40fbfedb46ff88cd7bfb646c7bcc63b",
+    "version": "2026年4-6月期2次速報"
+  },
+  "gaku-jk": {
+    "file": "gaku-jk.csv",
+    "how": "auto",
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe262_2/tables/gaku-jk2622.csv",
+    "fetched_at": "2026-11-17T10:34:46+09:00",
+    "sha256": "28c7c31e6f0809034acc75c5acf26817edf8039cb92066c0f6aa982a10bbf09c",
+    "version": "2026年4-6月期2次速報"
+  },
+  "gaku-mfy": {
+    "file": "gaku-mfy.csv",
+    "how": "auto",
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe262_2/tables/gaku-mfy2622.csv",
+    "fetched_at": "2026-11-17T10:34:47+09:00",
+    "sha256": "e351910a194e87d9ab62a447259db8616fc8b1c94f1256742a629e4467f43a50",
+    "version": "2026年4-6月期2次速報"
+  },
+  "gaku-mk": {
+    "file": "gaku-mk.csv",
+    "how": "auto",
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe262_2/tables/gaku-mk2622.csv",
+    "fetched_at": "2026-11-17T10:34:47+09:00",
+    "sha256": "f8f105600b9965442da990aa3b37616303caa4e609cb8f2bf733ccf1eca57bb3",
+    "version": "2026年4-6月期2次速報"
+  }
+}

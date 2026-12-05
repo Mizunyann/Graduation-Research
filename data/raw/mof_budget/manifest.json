@@ -1,0 +1,34 @@
+{
+  "fy2025_initial": {
+    "file": "DL202511001.zip",
+    "how": "auto",
+    "url": "https://www.bb.mof.go.jp/server/2025/csv/DL202511001.zip",
+    "fetched_at": "2026-11-17T10:35:17+09:00",
+    "sha256": "ad3e482a8c2102f29e8ccd1fc2484b4144650993781cd9c53e2b7a66166cdc2d",
+    "version": "令和7年度一般会計予算(修正成立)"
+  },
+  "fy2025_supplementary": {
+    "file": "DL202521001.zip",
+    "how": "auto",
+    "url": "https://www.bb.mof.go.jp/server/2025/csv/DL202521001.zip",
+    "fetched_at": "2026-11-17T10:35:18+09:00",
+    "sha256": "b0394b38ec5f252bd48ebcc6cb8f6c50c4605290ed94b3b22c285d478973b4a9",
+    "version": "令和7年度一般会計補正予算(第1号)"
+  },
+  "fy2026_initial": {
+    "file": "DL202611001.zip",
+    "how": "auto",
+    "url": "https://www.bb.mof.go.jp/server/2026/csv/DL202611001.zip",
+    "fetched_at": "2026-11-17T10:35:18+09:00",
+    "sha256": "7d4ed867c12c82d4a9581aed6c951ec93527d9d353ec4292fa21f49aa01ab808",
+    "version": "令和8年度一般会計予算"
+  },
+  "fy2026_supplementary": {
+    "file": "DL202621001.zip",
+    "how": "auto",
+    "url": "https://www.bb.mof.go.jp/server/2026/csv/DL202621001.zip",
+    "fetched_at": "2026-11-17T10:35:18+09:00",
+    "sha256": "5cf727069122e083ddecd3f8580e1d6b784d22dc37bbe4bef1183d3379a57e5a",
+    "version": "令和8年度一般会計補正予算(第1号)"
+  }
+}

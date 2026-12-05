@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# Reference objects
+Reference/*
+
+# LaTeX build output
+build/
+
+# MCMC の結果と予測の経路(数十MBになるため。README の results に詳細を記述してある)
+results/**/*.nc
+
+# API キーなどの秘密の値(e-Stat の appId など)
+.env

@@ -1,0 +1,51 @@
+# 実行ごとに替える設定。読むのは main.py だけ(README 3章)。
+# 仕様書で決めて替えない値(期間、ハイパーパラメータの候補、分析本体の割合など)は core/ に置く。
+
+[paths]  # リポジトリの根からの相対パス
+raw = "data/raw"
+processed = "data/processed"
+scenarios = "data/scenarios"
+results = "results"
+
+# MCMC の設定(Research-Spec.md 7.4.3、7.4.4)。値は仮のもので、C-4 で時間などを確かめてから決める。
+# 取り出す組の数は chains × draws。将来の誤差の種も seed から作る。
+# 種の値そのものに意味はないが、検証と本番の乱数の流れが重ならないように別の値にする。
+[mcmc.validate]  # 検証(4章)。140回回すため、組を減らせるように本番と分けておく
+chains = 4
+draws = 3000
+tune = 1000
+seed = 1
+
+[mcmc.forecast]  # 本番の推定(4章の6.)
+chains = 4
+draws = 3000
+tune = 1000
+seed = 2
+
+# 感度分析で替える値(sensitivity 段階)。本体の値は core/scenario.py と、推定した税収弾性値。
+[sensitivity.shares.low]  # 官の負担割合の低め(5章「区分と官の負担割合」)
+"官需・公共" = 0.8
+"研究開発" = 0.4
+"商業化(AI・半導体とデジタル)" = 0.2
+"商業化(そのほか)" = 0.1
+
+[sensitivity.shares.high]  # 同じく高め
+"官需・公共" = 1.0
+"研究開発" = 0.6
+"商業化(AI・半導体とデジタル)" = 0.4
+"商業化(そのほか)" = 0.25
+
+[sensitivity.front_loaded]  # 官の投資を前の年度に厚くする場合(5章 感度分析の3.)
+first_weight = 1.5
+last_weight = 0.5
+
+[sensitivity.supplementary]  # 2026年度に科学技術振興費の補正予算があった場合(5章 感度分析の4.)
+# 2026年度の当初予算に掛ける「補正予算÷当初予算」の倍率(財政統計の第19表)。
+# 0.284 は2009〜2025年度の中央値(2009年度の値)、0.898 は2025年度の値
+ratios = [0.284, 0.898]
+
+[sensitivity.tax_elasticity]  # 7.6節の感度分析
+# 比べる値。1.2 は財務省「後年度歳出・歳入への影響試算」(令和7・8年度版)の値、
+# 1.0 は税収が名目GDPと同じ率で伸び、税収対GDP比が変わらない場合の値
+reference = [1.2, 1.0]
+interval = 0.95  # 推定値の信頼区間の幅(両端を用いる)

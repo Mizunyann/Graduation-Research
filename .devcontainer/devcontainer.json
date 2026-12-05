@@ -1,0 +1,47 @@
+{
+  "name": "graduation-research",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/graduation-research,type=bind,consistency=cached",
+  "workspaceFolder": "/workspaces/graduation-research",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.14.3",
+      "enableShared": true
+    }
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/.claude,target=/home/vscode/.claude,type=bind,consistency=cached",
+    "source=${localEnv:HOME}/.gitconfig,target=/home/vscode/.gitconfig,type=bind,consistency=cached",
+    "source=${localEnv:HOME}/.ssh,target=/home/vscode/.ssh,type=bind,consistency=cached"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": ["James-Yu.latex-workshop"],
+      "settings": {
+        "latex-workshop.latex.autoBuild.run": "onSave",
+        "latex-workshop.latex.tools": [
+          {
+            "name": "latexmk-lualatex",
+            "command": "latexmk",
+            "args": ["-synctex=1", "-interaction=nonstopmode", "-file-line-error", "-lualatex", "-outdir=%OUTDIR%", "%DOC%"],
+            "env": {}
+          }
+        ],
+        "latex-workshop.latex.recipes": [
+          { "name": "latexmk (LuaLaTeX)", "tools": ["latexmk-lualatex"] }
+        ],
+        "latex-workshop.latex.recipe.default": "first",
+        "latex-workshop.latex.outDir": "%DIR%/build",
+        "latex-workshop.view.pdf.viewer": "tab",
+        "python.defaultInterpreterPath": "${containerWorkspaceFolder}/.venv/bin/python",
+        "python.analysis.extraPaths": ["program", "tests"]
+      }
+    }
+  },
+  "remoteUser": "vscode",
+  "postCreateCommand": "bash .devcontainer/post_create.sh"
+}
+

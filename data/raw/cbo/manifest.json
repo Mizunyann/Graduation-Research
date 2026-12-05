@@ -1,0 +1,10 @@
+{
+  "projections": {
+    "file": "51135-2026-02-Economic-Projections.xlsx",
+    "how": "manual",
+    "url": "https://www.cbo.gov/recurring-data/51135",
+    "fetched_at": "2026-11-17T10:35:12+09:00",
+    "sha256": "ae8f4920702fabf8fb3136bc94a42c53466cff5e890dec22396d8dc49dc2f776",
+    "version": "2026年2月"
+  }
+}

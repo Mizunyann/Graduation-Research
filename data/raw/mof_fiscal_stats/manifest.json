@@ -1,0 +1,26 @@
+{
+  "t08": {
+    "file": "08.xlsx",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/policy/budget/reference/statistics/08.xlsx",
+    "fetched_at": "2026-11-17T10:35:17+09:00",
+    "sha256": "1d17d017858a8cb68a1da84ade522b2a62f493a2b60225502ee917e8dc712703",
+    "version": "2024年度決算まで"
+  },
+  "t09": {
+    "file": "09.xlsx",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/policy/budget/reference/statistics/09.xlsx",
+    "fetched_at": "2026-11-17T10:35:17+09:00",
+    "sha256": "77708bcea2695b8d41b5e1596c270236b23aba14e7b179bd4a087b88ae872702",
+    "version": "2024年度決算まで"
+  },
+  "t20": {
+    "file": "20.xlsx",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/policy/budget/reference/statistics/20.xlsx",
+    "fetched_at": "2026-11-17T10:35:12+09:00",
+    "sha256": "7ba4cfc1494bba753f486f30fda924acd6bb1bccdbe2756fe35876285b4f3970",
+    "version": "2024年度決算まで"
+  }
+}

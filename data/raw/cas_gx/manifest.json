@@ -1,0 +1,18 @@
+{
+  "framework": {
+    "file": "framework.csv",
+    "how": "manual",
+    "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/kihon.pdf",
+    "fetched_at": "2026-11-17T10:35:19+09:00",
+    "sha256": "fc60282d982ba907bc6d575fa3a826c2cbfdf84db4cd81d6ef365ab37bce98f9",
+    "version": "2023年2月10日閣議決定"
+  },
+  "kihon": {
+    "file": "kihon.pdf",
+    "how": "auto",
+    "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/kihon.pdf",
+    "fetched_at": "2026-11-17T10:35:19+09:00",
+    "sha256": "650b86cc9afb58b4a3f35d1265afdd349fb4adc390a4ec0f377efe88cbfae393",
+    "version": "2023年2月10日閣議決定"
+  }
+}

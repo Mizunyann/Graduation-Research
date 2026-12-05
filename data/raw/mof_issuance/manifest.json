@@ -1,0 +1,58 @@
+{
+  "fy2021": {
+    "file": "issuanceplan211126.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2021/issuanceplan211126.pdf",
+    "fetched_at": "2026-11-17T10:35:25+09:00",
+    "sha256": "12c9a04cfb778dca011a6c14fe7121b8cab74b53a82bd4b36409217296e3dee8",
+    "version": "令和3年度補正後"
+  },
+  "fy2022": {
+    "file": "issuanceplan221108.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2022/issuanceplan221108.pdf",
+    "fetched_at": "2026-11-17T10:35:25+09:00",
+    "sha256": "0a8a675e33646f94431812c88f514c8a806475858c85e32969ba8f8abcd8a518",
+    "version": "令和4年度2次補正後"
+  },
+  "fy2023": {
+    "file": "issuanceplan231222.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2024/issuanceplan231222.pdf",
+    "fetched_at": "2026-11-17T10:35:28+09:00",
+    "sha256": "062177f58267fa7197f4c4b8d614517ab79c88274b2f268966e1fb5715bd9e51",
+    "version": "令和5年度12月変更後"
+  },
+  "fy2024": {
+    "file": "issuanceplan241129.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2024/issuanceplan241129.pdf",
+    "fetched_at": "2026-11-17T10:35:28+09:00",
+    "sha256": "b3c79909f15817bc51b0972f3dee9788e4dac0b89a3d83607cabf951fd462afc",
+    "version": "令和6年度補正後"
+  },
+  "fy2025": {
+    "file": "issuanceplan251128.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2025/issuanceplan251128.pdf",
+    "fetched_at": "2026-11-17T10:35:28+09:00",
+    "sha256": "706867624fbf11f6c2c5f6a16d7a2547832c1e2a20e3ad1510598daa286ad90a",
+    "version": "令和7年度補正後"
+  },
+  "fy2026": {
+    "file": "issuanceplan260603.pdf",
+    "how": "auto",
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2026/issuanceplan260603.pdf",
+    "fetched_at": "2026-11-17T10:35:28+09:00",
+    "sha256": "5deb8624ce6d04490be3d0e18094402ac821530ff0ab3c8b4055ba635fc0a53b",
+    "version": "令和8年度補正後"
+  },
+  "refunding": {
+    "file": "refunding.csv",
+    "how": "manual",
+    "url": "https://www.mof.go.jp/jgbs/issuance_plan/history.htm",
+    "fetched_at": "2026-11-17T10:35:28+09:00",
+    "sha256": "935ae207263bf2475380ccec28c0b4bcc4c582703eeca53087e3440ab87f00fa",
+    "version": "各年度の最終の版"
+  }
+}

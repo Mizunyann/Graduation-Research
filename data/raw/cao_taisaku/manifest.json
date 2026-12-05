@@ -1,0 +1,18 @@
+{
+  "framework": {
+    "file": "framework.csv",
+    "how": "manual",
+    "url": "https://www5.cao.go.jp/keizai1/keizaitaisaku/2024/1122_taisaku.pdf",
+    "fetched_at": "2026-11-17T10:35:19+09:00",
+    "sha256": "c617d05ff72986b045385ea331a746da69bd13572dbfacfdcd7d9c9a9e30d282",
+    "version": "2024年11月22日閣議決定"
+  },
+  "taisaku": {
+    "file": "1122_taisaku.pdf",
+    "how": "auto",
+    "url": "https://www5.cao.go.jp/keizai1/keizaitaisaku/2024/1122_taisaku.pdf",
+    "fetched_at": "2026-11-17T10:35:19+09:00",
+    "sha256": "473fb5e99b4d24f75c01c4091c1a9cad47e64314bb54127d7ab677ad02d6c7b0",
+    "version": "2024年11月22日閣議決定"
+  }
+}
