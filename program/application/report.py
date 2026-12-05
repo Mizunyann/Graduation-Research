@@ -963,7 +963,25 @@ def scenario_table(name: str, summary: pd.DataFrame, indicator: str, fiscal: boo
     periods = _periods(summary, indicator, fiscal)
     columns = _scenario_columns(summary, indicator, periods)
     table = pd.DataFrame({"期": [_period_label(p) for p in periods], **columns})
-    return Table(name, table, _decimals(list(columns), DIGITS))
+    return Table(name, table, _decimals(list(columns), DIGITS), groups=_scenario_groups(list(columns)))
+
+
+_SCENARIO_GROUP_LABELS = {A: "シナリオA", B: "シナリオB", DIFF: f"差({DIFF})"}
+
+
+def _scenario_groups(columns: Sequence[str]) -> dict[str, tuple[str, str]]:
+    """見出しを2段にする。上の段はシナリオ(A・B・B−A)、下の段は中央値・5%点・95%点。
+
+    「A 中央値」のような名前を1段に並べると、11列の表が本文の幅を超えるため。
+    「正である確率(%)」は1列だけを2段に折る。
+    """
+    groups: dict[str, tuple[str, str]] = {}
+    for column in columns:
+        scenario, _, label = column.partition(" ")
+        if scenario in _SCENARIO_GROUP_LABELS and label in _COLUMNS_SCENARIO:
+            groups[column] = (_SCENARIO_GROUP_LABELS[scenario], label)
+    groups[_PROBABILITY] = ("正である", "確率(%)")
+    return groups
 
 
 def pct_table(name: str, summary: pd.DataFrame, variable: str) -> Table:

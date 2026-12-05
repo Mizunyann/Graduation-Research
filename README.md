@@ -634,7 +634,7 @@
     - validate/：テスト期間の精度(accuracy)、選定の候補ごとの点数(selection)、収束の指標(convergence)、種によるぶれの確かめ(seed_*)、10年物国債の金利の中央値 − 実績(jgb10y_bias)、外れの要因の確かめ(1期あたりの予測と実績の変化(driver_drift)、実質GDPと債務残高の要因ごとの寄与(drivers_real_gdp・drivers_debt。ほかの変数のラグは合計の1行)、その内訳(drivers_lags)、主な係数(driver_coefficients))の表と、10年物国債の金利のテスト期間の予測(jgb10y.pdf)、選定期間の起点ごとの予測(selection.pdf)の図。
     - tax_elasticity/：税収弾性値の回帰の係数(coefficients)とまとめ(summary)、推定の後に足した確かめ(test_e、leave_one_out、robustness、without_e1、autocorrelation)。
     - forecast/：
-      - 指標ごとの表：内生変数9つ(自然対数の100倍の変数は、差を「何%違うか」で示す *_pct も)と債務残高対GDP比は予測期間のすべての四半期、年度の指標(ネットの利払い費とその名目GDP比、名目GDP、実効の金利 r、名目GDP成長率 g、r − g)は2027〜2031年度。A・B・B − A の中央値と90%区間、差が正である確率を持つ。
+      - 指標ごとの表：内生変数9つ(自然対数の100倍の変数は、差を「何%違うか」で示す *_pct も)と債務残高対GDP比は予測期間のすべての四半期、年度の指標(ネットの利払い費とその名目GDP比、名目GDP、実効の金利 r、名目GDP成長率 g、r − g)は2027〜2031年度。A・B・B − A の中央値と90%区間、差が正である確率を持つ。LaTeX の見出しは2段にし、上の段をシナリオ(シナリオA・シナリオB・差(B-A))、下の段を中央値・5%点・95%点にする(1段に並べると11列の表が本文の幅を超えるため)。
       - ネットの利払い費の内訳(interest_parts)、税収として返ってきた割合(tax_return_share_fy)、債務の増え方の内訳(decomposition)。
       - 両シナリオの処置変数の年度の値(treatment_fy)：2026〜2031年度について、変数ごとにシナリオAの延長分・上乗せ分・シナリオBの合計・B÷A。年度の値は4つの四半期の和で、2026年度には2026Q2 の実績を含む。
       - シナリオの差の要因別分解(Research-Spec.md 7.7節)：実質GDPと消費者物価指数の差の要因ごとの寄与(scenario_drivers)と、処置変数と消費者物価指数のラグの係数(scenario_driver_coefficients)。

@@ -513,6 +513,16 @@ def test_scenario_table_takes_values_from_summary(outputs):
     assert len(tables["forecast/jgb10y"].table) == len(PERIODS)  # 四半期の指標は予測期間のすべての期
 
 
+def test_scenario_table_folds_header_by_scenario(outputs):
+    tables, _ = outputs
+    groups = tables["forecast/interest_fy"].groups
+    assert groups["A 中央値"] == ("シナリオA", "中央値")
+    assert groups["B 5%点"] == ("シナリオB", "5%点")
+    assert groups["B-A 95%点"] == ("差(B-A)", "95%点")
+    assert groups["正である確率(%)"] == ("正である", "確率(%)")
+    assert "期" not in groups
+
+
 def test_boj_holdings_multiply_each_draw_before_quantiles(outputs):
     tables, _ = outputs
     table = tables["forecast/boj_holdings"].table

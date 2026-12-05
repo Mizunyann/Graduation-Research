@@ -1707,6 +1707,7 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
 \ref{sec:variable-preprocess}節で述べた、輸出ウエイトで加重した海外の実質GDPの合成から外した国の重みを、期間ごとに表\ref{tab:excluded-foreign-gdp-periods}に示す。
 
 \begin{table}[H]
+  \vspace*{3\baselineskip}
   \centering\footnotesize
   \caption{海外の実質GDPの合成から外した国の重み(期間ごと)}\label{tab:excluded-foreign-gdp-periods}
   \input{../results/describe/excluded_foreign_gdp_periods.tex}
@@ -1720,7 +1721,7 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
 
 \section{同じ値のダミー変数の列を1つにまとめる理由}\label{sec:appendix-dummy-sum}
 
-\ref{sec:bvar}節で述べた通り、ラグをとったダミー変数の列のうち、別の列とまったく同じ値になるものは1つにまとめる。ここでは、その理由である「同じ列の2つの係数はデータからは和しか決まらない」ことを補足する。
+\ref{sec:bvar}節で述べた通り、ラグをとったダミー変数の列のうち、別の列とまったく同じ値になるものは1つにまとめる。ここでは、その理由である「同じ列の2つの係数はデータからは和しか決まらない」について補足説明する。
 
 ある内生変数の式で、まったく同じ値をとる2つの列を$x_t$、その係数を$\beta_1$, $\beta_2$とする。2つの列は、式の中でいつも
 \begin{equation}
@@ -1728,24 +1729,26 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
 \end{equation}
 の形で現れるため、式の当てはまりは和$\beta_1 + \beta_2$だけで決まる。たとえば$(\beta_1, \beta_2)$が$(3, 0)$でも$(0, 3)$でも$(10, -7)$でも、誤差はまったく同じになり、尤度も等しい。つまり、データは和については情報を持つが、和を2つの係数にどう分けるかについては情報を持たない。
 
-ベイズ推定では、データが情報を持たない方向は、事前分布だけで決まる。ダミー変数の係数の事前分布は、1とした期のずれを打ち消せるよう幅を広くしている(\ref{sec:prior}節)ため、分け方はほとんど縛られない。その結果、事後分布は、$\beta_1 + \beta_2$が一定となる直線に沿って細長く伸びた形になる。
+ベイズ推定では、データが情報を持たない要素は事前分布だけで決まる。ダミー変数の係数の事前分布は、1とした期のデータの極端なずれを打ち消せるよう幅を広くしている(\ref{sec:prior}節)ため、分け方はほとんど縛られない。その結果、事後分布は、$\beta_1 + \beta_2$が一定となる直線に沿って細長く伸びた形になる。
 
 このような分布は、MCMC(\ref{sec:mcmc}節)にとって扱いにくい。NUTSは、分布の幅の狭い方向に合わせて歩幅を小さくしなければならない一方で、細長い方向の端から端までは、多くの歩数をかけないと移動できない。そのため、チェーンが分布全体を歩き回るのに時間がかかり、ESSが小さくなったり、R-hatが目安を満たさなかったり、発散が起きたりしやすい。2つの列を1つにまとめれば、係数は和に当たる1つだけになり、データから決まらない方向はなくなる。予測に効くのも和だけであるため、まとめることで予測の意味が変わることはない。
 
+\clearpage% 11.3節を表の頭とともに新しいページから始める
 \section{シナリオBの製品・技術ごとの区分}\label{sec:appendix-roadmap}
 
 \ref{sec:scenario}節で述べたシナリオBの上乗せ分の、製品・技術ごとの区分と入れ先を表\ref{tab:roadmap-items}に示す。官民投資額は内閣府の資料\cite{cao_kanmin2026}と官民投資ロードマップ\cite{roadmap2026}による。
 
 {\scriptsize
 \setlength{\tabcolsep}{3pt}
-\begin{longtable}{>{\raggedright\arraybackslash}p{7\zw}>{\raggedright\arraybackslash}p{13\zw}>{\raggedleft\arraybackslash}p{4\zw}>{\raggedleft\arraybackslash}p{4\zw}>{\raggedright\arraybackslash}p{6\zw}>{\raggedright\arraybackslash}p{7\zw}>{\raggedleft\arraybackslash}p{4\zw}}
+\newcommand*{\lhead}[1]{\raggedright\arraybackslash #1}% 見出しは左揃え
+\begin{longtable}{>{\raggedright\arraybackslash}p{7\zw}>{\raggedright\arraybackslash}p{13\zw}>{\raggedleft\arraybackslash}p{5\zw}>{\raggedleft\arraybackslash}p{4\zw}>{\raggedright\arraybackslash}p{6\zw}>{\raggedright\arraybackslash}p{8\zw}>{\raggedleft\arraybackslash}p{5\zw}}
   \caption{シナリオBの製品・技術ごとの区分と入れ先}\label{tab:roadmap-items} \\
   \toprule
-  分野 & 主要な製品・技術等 & 官民投資額(兆円) & 期間の終わり(年度) & 区分 & 入れ先 & 年あたりの官(兆円) \\
+  \lhead{分野} & \lhead{主要な製品・技術等} & \lhead{官民投資額\newline(兆円)} & \lhead{期間の終わり(年度)} & \lhead{区分} & \lhead{入れ先} & \lhead{年あたりの\newline{}官の投資額\newline(兆円)} \\
   \midrule
   \endfirsthead
   \toprule
-  分野 & 主要な製品・技術等 & 官民投資額(兆円) & 期間の終わり(年度) & 区分 & 入れ先 & 年あたりの官(兆円) \\
+  \lhead{分野} & \lhead{主要な製品・技術等} & \lhead{官民投資額\newline(兆円)} & \lhead{期間の終わり(年度)} & \lhead{区分} & \lhead{入れ先} & \lhead{年あたりの\newline{}官の投資額\newline(兆円)} \\
   \midrule
   \endhead
   \bottomrule
@@ -1818,7 +1821,9 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
 
 \section{税収弾性値の推定の確かめ}\label{sec:appendix-tax}
 
-\ref{sec:budget}節の税収弾性値の推定で、$e_1$が負で有意でなかったため、推定の後に次の確かめを足した。予測に用いる値は、推定値のまま変えていない。推定の方法をデータを見る前に固定したためである。
+\ref{sec:budget}節の税収弾性値の推定で、$e_1$が負で有意でなかったため、推定の後に次の確かめを足した。債務残高の予測に用いる値は、推定値のまま変えていない。推定の方法をデータを見る前に固定したためである。
+
+まず、合計の税収弾性値$e = e_0 + e_1$が0や1と異なるかを、$t$検定で確かめた(表\ref{tab:tax-test-e})。1は、感度分析で比べる値の1.0である。$e$は、0とも1とも有意水準5\%で有意に異なった。
 
 \begin{table}[H]
   \centering\small
@@ -1826,11 +1831,15 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
   \input{../results/report/tax_elasticity/test_e.tex}
 \end{table}
 
+次に、特定の年度に推定が引っ張られていないかを見るため、30年度を1年度ずつ除いて推定し直した(表\ref{tab:tax-leave-one-out})。どの年度を除いても、$e_0$は2.05〜2.52、$e_1$は$-0.38$〜$-0.09$の範囲にあり、$e_1$の符号は負のまま変わらなかった。なお、1997年度と2014年度を除いた推定は全年度の推定と同じ値になり、2019年度と2020年度を除いた推定も互いに同じ値になる。これらの年度の当てはまりは、消費税率の引き上げダミーだけで決まるためである。
+
 \begin{table}[H]
   \centering\small
   \caption{1年度ずつ除いた推定}\label{tab:tax-leave-one-out}
   \input{../results/report/tax_elasticity/leave_one_out.tex}
 \end{table}
+
+また、危機の年度(リーマンショックの2008・2009年度、コロナ禍の2020・2021年度)を除いた推定と、期間を前半(1996〜2010年度)と後半(2011〜2025年度)に分けた推定を表\ref{tab:tax-robustness}に示す。危機の年度を除いても、$e_1$の符号は変わらなかった。一方、前後半に分けると、$e_0$は前半が3.22、後半が0.67で大きく違う。後半には、名目GDPと税収が逆の向きに動いた年度(2011・2016・2019・2020年度)が多く含まれ、税収の構成の変化や制度の変更も重なっている。それらの影響によって、後半の弾性値が小さく出ている可能性がある。
 
 \begin{table}[H]
   \centering\footnotesize
@@ -1839,11 +1848,15 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
   \input{../results/report/tax_elasticity/robustness.tex}
 \end{table}
 
+前の年度の名目GDPの伸びを除き、$e_1 = 0$とした推定を表\ref{tab:tax-without-e1}に示す。$e_0$は2.17で、感度分析で用いた推定値$e$の95\%信頼区間(1.09〜2.94)の中に入る。そのため、$e_1$を0とみなしても、結果は感度分析で示した範囲の中にとどまる。債務残高の予測は、この値ではやり直していない。
+
 \begin{table}[H]
   \centering\small
   \caption{$e_1=0$とした推定}\label{tab:tax-without-e1}
   \input{../results/report/tax_elasticity/without_e1.tex}
 \end{table}
+
+最後に、残差の自己相関を、Breusch–Godfrey検定(ラグ1と2)で確かめた(表\ref{tab:tax-autocorrelation})。$p$値はどちらも0.05を大きく上回り、自己相関があるとは言えない。そのため、\ref{sec:budget}節で述べた、誤差に自己相関があると信頼区間の幅が正しくなくなるという限界は、大きくは当てはまらないと考えられる。
 
 \begin{table}[H]
   \centering\small
@@ -1851,9 +1864,10 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
   \input{../results/report/tax_elasticity/autocorrelation.tex}
 \end{table}
 
+\clearpage% 11.5節を新しいページから始める
 \section{VARだけで求めたシナリオBの債務残高}\label{sec:appendix-var-debt}
 
-\ref{sec:budget}節で述べた、VARだけで求めたシナリオBの債務残高(予算の制約で置き換えない場合)を表\ref{tab:var-only-debt}に示す。シナリオAの値は本体と同じである。2032Q1の差(B$-$A)の中央値は$+93.2$兆円(90\%区間は$-92.6$〜$+300.4$兆円)であり、予算の制約で求めた本体の$+15.6$兆円(\ref{sec:results-difference}節)より大きい。
+\ref{sec:budget}節で述べた、VARだけで求めたシナリオBの債務残高(予算の制約で置き換えない場合)を表\ref{tab:var-only-debt}に示す。シナリオAは元々の設定でも予算の制約を使っていないので、今回の検証でも同じ結果となる。2032Q1の差(B$-$A)の中央値は$+93.2$兆円(90\%区間は$-92.6$〜$+300.4$兆円)であり、予算の制約で求めた本体の$+15.6$兆円(\ref{sec:results-difference}節)より大きい。
 
 \begin{table}[H]
   \centering\footnotesize
