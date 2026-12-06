@@ -523,6 +523,25 @@ def test_scenario_table_folds_header_by_scenario(outputs):
     assert "期" not in groups
 
 
+def test_diff_table_shows_point_difference_of_level_variable(outputs):
+    tables, _ = outputs
+    table = tables["forecast/jgb10y_diff"].table
+    level = tables["forecast/jgb10y"].table
+    assert list(table.columns) == ["期", "B-A 中央値", "B-A 5%点", "B-A 95%点", "正である確率(%)"]
+    for column in table.columns[1:]:
+        assert table[column].tolist() == level[column].tolist()
+    assert "forecast/real_gdp_diff" not in tables  # 自然対数の100倍の変数は *_pct で示す
+
+
+def test_interest_parts_groups_rows_by_part(outputs):
+    tables, _ = outputs
+    table = tables["forecast/interest_parts"]
+    assert table.row_groups == "年度"
+    assert "内訳" not in table.table.columns
+    assert all("：" in v and v.endswith("年度") for v in table.table["年度"])
+    assert table.groups["A 中央値"] == ("シナリオA", "中央値")
+
+
 def test_boj_holdings_multiply_each_draw_before_quantiles(outputs):
     tables, _ = outputs
     table = tables["forecast/boj_holdings"].table
@@ -592,8 +611,13 @@ def test_sensitivity_tables_put_main_first(outputs):
     assert list(share.columns) == ["場合", "中央値", "5%点", "95%点"]  # シナリオBだけの値
     decomposition = tables["sensitivity/decomposition"].table
     assert set(decomposition["場合"]) == {"元の仮定", "税収弾性値 1.20"}  # 本体と税収弾性値の場合だけ
-    addon_table = tables["sensitivity/addon_annual"].table
-    assert addon_table.loc[0, "官の負担割合の低め industry_spending"] == 2.5
+    addon = tables["sensitivity/addon_annual"]
+    assert addon.row_groups == "場合"  # 場合を区分の見出しの行にする
+    addon_table = addon.table.set_index("場合")
+    assert addon_table.loc["官の負担割合の低め：industry_spending", "2027年度"] == 2.5
+    assert tables["sensitivity/debt_to_gdp"].groups["B-A 中央値"] == ("差(B-A)", "中央値")  # 見出しは2段
+    assert tables["sensitivity/debt_to_gdp"].widths == {"場合": report.SENSITIVITY_CASE_WIDTH}  # 長い名前を折り返す
+    assert not tables["sensitivity/tax_return_share_fy"].groups
 
 
 def test_figures_hold_expected_panels(outputs):

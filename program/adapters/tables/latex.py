@@ -106,7 +106,9 @@ def _grouped_rows(cells: list[list[str]], at: int, values: list[object]) -> list
             lines.append(" & ".join(row) + r" \\")
             continue
         if group != current:
-            lines.append(" & ".join(escape(group) if k == at else "" for k in range(len(row))) + r" \\")
+            # 区分の名前は右の空いた列にはみ出してよい(\multicolumn)。区分の列の幅を区分の名前で広げないため
+            heading = [""] * at + [rf"\multicolumn{{{len(row) - at}}}{{l}}{{{escape(group)}}}"]
+            lines.append(" & ".join(heading) + r" \\")
             current = group
         row = [_ROW_INDENT + escape(name) if k == at else c for k, c in enumerate(row)]
         lines.append(" & ".join(row) + r" \\")

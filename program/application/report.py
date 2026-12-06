@@ -599,8 +599,8 @@ def seed_tables(check: Mapping) -> list[Table]:
             "項目": [
                 "確かめた場合",
                 "確かめなかった場合",
-                "点数の差のためだけに測った候補が1位になった種",
-                "やり直しが要るか",
+                "点数の差によって測り足した候補が1位になった種",
+                "推定のやり直しが要るか",
             ],
             "内容": [
                 "・".join(_CASES_SEED.get(c["case"], c["case"]) for c in check["cases"] if c["checked"]) or "なし",
@@ -993,6 +993,18 @@ def pct_table(name: str, summary: pd.DataFrame, variable: str) -> Table:
     return Table(name, table, _decimals(list(columns), DIGITS))
 
 
+def diff_table(name: str, summary: pd.DataFrame, variable: str) -> Table:
+    """水準のまま入れた変数(%で表す率)の差を、%ポイント(B − A)だけで示す。
+
+    値は scenario_table の差(B−A)の列と同じ。差だけを見る表を、自然対数の100倍の変数の *_pct と並べて
+    置けるようにするため。
+    """
+    periods = _periods(summary, variable, False)
+    columns = _diff_columns(summary, variable, periods)
+    table = pd.DataFrame({"期": periods, **columns})
+    return Table(name, table, _decimals(list(columns), DIGITS))
+
+
 def projection_tables(
     prefix: str,
     result: ProjectionResults,
@@ -1006,6 +1018,8 @@ def projection_tables(
         out.append(scenario_table(f"{prefix}/{spec.name}", s, spec.name, fiscal=False))
         if spec.form is Form.LOG100:
             out.append(pct_table(f"{prefix}/{spec.name}_pct", s, spec.name))
+        elif spec.form is Form.LEVEL:
+            out.append(diff_table(f"{prefix}/{spec.name}_diff", s, spec.name))
     out.append(scenario_table(f"{prefix}/debt_to_gdp", s, "debt_to_gdp", fiscal=False))
     for indicator in FISCAL_YEAR_TABLES:
         out.append(scenario_table(f"{prefix}/{indicator}", s, indicator, fiscal=True))
@@ -1016,14 +1030,23 @@ def projection_tables(
         parts.append(
             pd.DataFrame(
                 {
-                    "内訳": labels[indicator][0],
-                    "年度": [_period_label(p) for p in periods],
+                    # 「内訳：年度」の形にし、LaTeX では内訳を区分の見出しの行にする(内訳の列を毎行書くと幅を超えるため)
+                    "年度": [f"{labels[indicator][0]}：{_period_label(p)}" for p in periods],
                     **_scenario_columns(s, indicator, periods),
                 }
             )
         )
     parts_table = pd.concat(parts, ignore_index=True)
-    out.append(Table(f"{prefix}/interest_parts", parts_table, _decimals(list(parts_table.columns[2:]), DIGITS)))
+    value_columns = list(parts_table.columns[1:])
+    out.append(
+        Table(
+            f"{prefix}/interest_parts",
+            parts_table,
+            _decimals(value_columns, DIGITS),
+            groups=_scenario_groups(value_columns),
+            row_groups="年度",
+        )
+    )
 
     periods = _periods(s, "tax_return_share_fy", True)
     columns = _b_columns(s, "tax_return_share_fy", periods)
@@ -1306,6 +1329,11 @@ def _all_results(
     return [("main", MAIN, forecast)] + [(n, case_label(n, r.meta), r) for n, r in cases.items()]
 
 
+SENSITIVITY_CASE_WIDTH = r"11\zw"
+"""A・B・B−A を並べた11列の感度分析の表で、場合の名前の列の幅。長い名前(「日銀保有割合をVARの中で切り詰めない」など)を
+折り返さないと、論文の幅を超えるため。"""
+
+
 def sensitivity_tables(
     forecast: ProjectionResults,
     cases: Mapping[str, ProjectionResults],
@@ -1328,14 +1356,28 @@ def sensitivity_tables(
                 for k, v in _scenario_columns(r.summary, indicator, [period]).items():
                     columns.setdefault(k, []).append(v[0])
         table = pd.DataFrame({"場合": [label for _, label, _ in everything], **columns})
-        out.append(Table(f"sensitivity/{indicator}", table, _decimals(list(columns), DIGITS)))
+        if indicator == "tax_return_share_fy":
+            # シナリオBだけの値で、4列の表は見出しを1段にしても収まる
+            out.append(Table(f"sensitivity/{indicator}", table, _decimals(list(columns), DIGITS)))
+        else:
+            out.append(
+                Table(
+                    f"sensitivity/{indicator}",
+                    table,
+                    _decimals(list(columns), DIGITS),
+                    groups=_scenario_groups(list(columns)),
+                    widths={"場合": SENSITIVITY_CASE_WIDTH},
+                )
+            )
         if forms.get(indicator) is Form.LOG100:
             pct: dict[str, list] = {}
             for _, _, r in everything:
                 for k, v in _diff_columns(r.summary, f"{indicator}_pct", [period]).items():
                     pct.setdefault(k, []).append(v[0])
             table = pd.DataFrame({"場合": [label for _, label, _ in everything], **pct})
-            out.append(Table(f"sensitivity/{indicator}_pct", table, _decimals(list(pct), DIGITS)))
+            out.append(
+                Table(f"sensitivity/{indicator}_pct", table, _decimals(list(pct), DIGITS), groups=_scenario_groups(list(pct)))
+            )
 
     # 税収弾性値の場合ごとの、債務の増え方の内訳(7.6節)
     parts = []
@@ -1348,20 +1390,28 @@ def sensitivity_tables(
         Table("sensitivity/decomposition", decomposition, _decimals(list(decomposition.columns[3:]), DIGITS))
     )
 
-    # 上乗せ分そのものを替えた場合の、年度ごとの上乗せ分
+    # 上乗せ分そのものを替えた場合の、年度ごとの上乗せ分。
+    # 行を「場合：処置変数」、列を年度にする(場合×処置変数を列に並べると、論文の幅を大きく超えるため)。
+    # LaTeX では場合を区分の見出しの行にする
     if forecast.addon_annual is None:
         raise ValueError("本体の addon_annual(data/scenarios/addon_annual.csv)が渡されていない")
-    addon = {"年度": [f"{y}年度" for y in forecast.addon_annual.index]}
+    years = list(forecast.addon_annual.index)
+    rows: list[dict[str, object]] = []
     for name, label, r in everything:
         if name != "main" and name not in TREATMENT_CASES:
             continue
         if r.addon_annual is None:
             raise ValueError(f"{name} の addon_annual.csv がない")
-        table = r.addon_annual.reindex(forecast.addon_annual.index)
+        table = r.addon_annual.reindex(years)
         for column in table.columns:
-            addon[f"{label} {specs[column].label}"] = table[column].to_numpy()
-    addon_table = pd.DataFrame(addon)
-    out.append(Table("sensitivity/addon_annual", addon_table, {c: DIGITS for c in addon_table.columns[1:]}))
+            rows.append(
+                {"場合": f"{label}：{specs[column].label}",
+                 **{f"{y}年度": v for y, v in zip(years, table[column].to_numpy())}}
+            )
+    addon_table = pd.DataFrame(rows)
+    out.append(
+        Table("sensitivity/addon_annual", addon_table, {c: DIGITS for c in addon_table.columns[1:]}, row_groups="場合")
+    )
     return out
 
 

@@ -1902,19 +1902,20 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
   \end{minipage}
 \end{table}
 
+\clearpage% 11.6節を新しいページから始める
 \section{選定期間の起点ごとの予測}\label{sec:appendix-selection}
 
 \ref{sec:selection}節で選んだハイパーパラメータによる、選定期間の起点ごとの目的変数3つの予測と実績を、図\ref{fig:validate-selection}に示す。
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.85\textwidth]{../results/report/validate/selection.pdf}
+  \includegraphics[width=0.8\textwidth]{../results/report/validate/selection.pdf}
   \caption{選定期間の起点ごとの目的変数の予測と実績}\label{fig:validate-selection}
 \end{figure}
 
 \section{精度検証の推定の確かめ}\label{sec:appendix-seeds}
 
-\ref{sec:validation-checks}節で述べた、推定し直した影響と、取り出す組の数の確かめの詳細を示す。乱数の種は、もとの種(1)に加えて11〜14の4通りとした。表\ref{tab:seed-scores}は、順位が入れ替わりうる候補などについて、種ごとの点数とその幅(最大$-$最小)を示す。測る候補は、各段階のもとの種での1位と2位に、1位との点数の差がその2候補の幅の大きいほうの2倍(表\ref{tab:seed-thresholds})未満の候補を測り足して決めた。
+\ref{sec:validation-checks}節で述べた、推定し直した影響と、取り出す組の数の確かめの詳細を示す。乱数の種は、もとの種(1)に加えて11〜14の4通りとした。表\ref{tab:seed-scores}は、順位が入れ替わりうる候補などについて、種ごとの点数とその幅(最大$-$最小)を示す。測る候補は、各段階のもとの種での1位と2位の2候補に、1位との点数の差が基準(1位と2位の幅のうち大きいほうの2倍。表\ref{tab:seed-thresholds})未満の候補を測り足して決めた。
 
 \begin{table}[H]
   \centering\small
@@ -1962,6 +1963,7 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
   \input{../results/report/validate/seed_summary.tex}
 \end{table}
 
+\clearpage% 11.8節を新しいページから始める
 \section{ほかの内生変数のシナリオの差の分布とシナリオごとの水準の予測分布}\label{sec:appendix-other-variables}
 
 第\ref{ch:results}章で扱わなかった内生変数(債務残高のうち日銀が保有する割合、政策金利、消費者物価指数、GDPデフレーター、名目実効為替レート)の、シナリオの差(B$-$A)の分布を図\ref{fig:differences-other}に、シナリオA・Bの予測分布を図\ref{fig:scenarios-other}に示す。第\ref{ch:results}章と同じく、差を先に示す。
@@ -1978,9 +1980,10 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
   \caption{ほかの内生変数のシナリオA・Bの予測分布}\label{fig:scenarios-other}
 \end{figure}
 
+\clearpage% 11.9節を新しいページから始める
 \section{目的変数と中間因子の四半期ごとの予測}\label{sec:appendix-forecast-tables}
 
-第\ref{ch:results}章で示した、目的変数と中間因子の四半期ごとの予測を示す。シナリオの差を百分率で示した値は表\ref{tab:forecast-real-gdp-pct}・表\ref{tab:forecast-debt-pct}・表\ref{tab:forecast-capex-pct}に、各シナリオの予測分布と差を元の単位で示した値は表\ref{tab:forecast-real-gdp}〜表\ref{tab:forecast-capex}に示す。
+第\ref{ch:results}章で示した、目的変数と中間因子の四半期ごとの予測を示す。シナリオの差を百分率で示した値は表\ref{tab:forecast-real-gdp-pct}・表\ref{tab:forecast-debt-pct}・表\ref{tab:forecast-capex-pct}に示す。10年物国債の金利は率であるため、シナリオの差は\%ポイントで表\ref{tab:forecast-jgb10y-diff}に示す。また、各シナリオの予測分布と差を元の単位で示した値は表\ref{tab:forecast-real-gdp}〜表\ref{tab:forecast-capex}に示す。
 
 \begin{table}[H]
   \centering\footnotesize
@@ -1989,6 +1992,13 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
 \end{table}
 
 \begin{table}[H]
+  \centering\footnotesize
+  \caption{10年物国債の金利のシナリオの差(\%ポイント)}\label{tab:forecast-jgb10y-diff}
+  \input{../results/report/forecast/jgb10y_diff.tex}
+\end{table}
+
+\begin{table}[H]
+  \vspace*{4\baselineskip}% このページの表2つを下げる
   \centering\footnotesize
   \caption{債務残高のシナリオの差(\%)}\label{tab:forecast-debt-pct}
   \input{../results/report/forecast/debt_pct.tex}
@@ -2001,6 +2011,7 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
 \end{table}
 
 \begin{table}[H]
+  \vspace*{4\baselineskip}% このページの表2つを下げる
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{実質GDPの予測(兆円、2020暦年連鎖価格)}\label{tab:forecast-real-gdp}
@@ -2028,6 +2039,7 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
   \input{../results/report/forecast/strategic_capex.tex}
 \end{table}
 
+\clearpage% 11.10節を新しいページから始める
 \section{ネットの利払い費の計算の詳細}\label{sec:appendix-interest}
 
 \ref{sec:discussion-indicators}節の式(\ref{eq:interest})に入れる値のうち、VARが予測しない値の求め方と、その確かめ・限界を示す。2026Q2時点で固定した値を表\ref{tab:fixed-values}に、ネットの利払い費の内訳を表\ref{tab:interest-parts}に示す。
@@ -2040,9 +2052,12 @@ $r-g$を見るのは、債務の対GDP比$d$が、基礎的財政収支の赤字
 
 \subsection{①a 平均利率}
 
-10年物国債の金利を債務残高の全体に当てはめると、すでに発行した国債の利率は満期まで変わらないため、金利が上がる局面では利払い費を過大に見積もる。そこで、毎期、満期が来て借り換える分と新たに増えた分だけがその期の10年物国債の金利$i_t$で発行され、残りは前の期の利率のままとした平均利率$\bar r_t$を、次の式で更新する。
+10年物国債の金利を債務残高の全体に当てはめると、すでに発行した国債の利率は満期まで変わらないため、金利が上がる局面では利払い費を過大に見積もる。そこで、毎期、満期が来て借り換える分と新たに発行されて増えた分だけがその期の10年物国債の金利$i_t$で発行され、残りは前の期の利率のままとした平均利率$\bar r_t$を、次の式で更新する。
 \begin{equation}
-  \bar r_t = \bar r_{t-1} + \frac{N_t}{D_t - S^{\mbox{全}}_t}\left(i_t - \bar r_{t-1}\right), \qquad N_t = \frac{\phi}{4}\left(D_{t-1} - S^{\mbox{全}}_{t-1}\right) + \max\left(\left(D_t - S^{\mbox{全}}_t\right) - \left(D_{t-1} - S^{\mbox{全}}_{t-1}\right),\ 0\right)
+  \begin{gathered}
+  \bar r_t = \bar r_{t-1} + \frac{N_t}{D_t - S^{\mbox{全}}_t}\left(i_t - \bar r_{t-1}\right), \\
+  N_t = \frac{\phi}{4}\left(D_{t-1} - S^{\mbox{全}}_{t-1}\right) + \max\left(\left(D_t - S^{\mbox{全}}_t\right) - \left(D_{t-1} - S^{\mbox{全}}_{t-1}\right),\ 0\right)
+  \end{gathered}
 \end{equation}
 $S^{\mbox{全}}_t$は、日銀が持つ分を含めた国庫短期証券の全体の残高である。平均利率を「国庫短期証券を除いた債務」の平均利率とみなし、更新の式の残高からも国庫短期証券を除く。予測期間では日銀は国庫短期証券を持たないとみなすため、$S^{\mbox{全}}_t = S$となる。
 
@@ -2074,13 +2089,13 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 
 平均利率には、次の限界がある。第一に、新しく発行する国債には短期債から超長期債まで含まれ、その利率の平均は10年物国債の金利と一致しない。再現の確かめで式による値がどの年度も実績より低かったのはこのためと考えられ、予測期間でも超長期債と10年物の金利差が大きいままなら、予測期間の終わりまでに0.2\%ポイント前後低めになる可能性がある。ただし、このずれは両シナリオに同じように入るため、シナリオの差ではかなり打ち消し合う。第二に、日銀が持つ国債と日銀以外が持つ国債、財投債と借入金も、普通国債と同じ平均利率で同じ速さで借り換わるとみなしている。借入金(2026年6月末に40.5兆円、債務残高の3\%)は、割合が小さく、利率が0.5\%ポイントずれても年0.2兆円ほどであるため、分けて扱わない。
 
-\subsection{①b 国庫短期証券}
+\subsection{①b 国庫短期証券への利払い}
 
 日銀以外が持つ国庫短期証券の残高$S$を、2026年6月末の値(135.5兆円)で固定し、その期の政策金利を掛ける。2026年6月末の日銀の国庫短期証券の保有は0であるため、予測期間も日銀は国庫短期証券を持たないとみなす。残高を固定するのは、対になる外貨準備の外貨建ての額も固定しており、扱いをそろえるためである。利率を政策金利で代えられるかを、財務省「国債金利情報」の1年物と無担保コールレートの四半期の平均で確かめると(1994Q1〜2026Q4)、水準の相関は0.965、前の期からの変化の相関は0.807で、よく一緒に動く。
 
 限界は次の2つである。第一に、残高を固定するため、為替介入の時期のような大きな残高の変動は反映できない(2026年9月末には105.1兆円へ30兆円減った)。ただし、介入では国庫短期証券と外貨準備が同じ向きに動くため、①bと③で一部打ち消し合う。第二に、利上げの局面では1年物がコールレートより0.2〜0.4\%ポイント高いため、①bを年0.5兆円ほどまで低めに見積もる。
 
-\subsection{② 日銀当座預金}
+\subsection{② 日銀当座預金への付利}
 
 当座預金の残高を、$K_t = k\, b_t D_t$とし、$k$は2026Q2の「当座預金÷日銀が持つ国債の額」(0.883)で固定する。日銀が持つ国債の額は、①と同じく日銀保有割合×債務残高(額面)とし、①と②で測り方をそろえる。付利の利率は政策金利とする。限界として、利息が付かない所要準備の分を区別しないため、②はやや大きめに出る。また、マイナス金利政策のときにマイナスの金利が付いたのは当座預金の一部(政策金利残高)だけであったが、②は当座預金の全体に政策金利を掛けるため、政策金利がマイナスになる経路では、日銀が受け取る利息を大きめに見積もる。
 
@@ -2088,23 +2103,24 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 
 財政投融資の貸付金$L$は、財務省「財政融資資金現在高」の2026年6月末の貸付金(119.4兆円)で固定し、①aと同じ平均利率を掛ける。対になる財投債と期間・金利の条件をそろえて運用しているため、利払いと同じように新しい金利へ置き換わるとみなす。貸付先には一般会計と特別会計も含まれるが、その分の利息は政府の中で①aと③に同じ額が入って打ち消し合うため、全額を含める。
 
-外貨準備$F_t$は、財務省「外貨準備等の状況」の2026年6月末の外貨準備のうち「外貨」(証券と預金、1,090,515百万ドル)を同月末のドル円の相場で円にした額(176.9兆円)とし、外貨建ての額を固定して、名目実効為替レートで円建ての額に換算する($F_t = F_{2026Q2} \times$名目実効為替レート$_{2026Q2}$÷名目実効為替レート$_t$)。金は利息を生まないため含めない。利回り$r^{FX}$は、外国為替資金特別会計の2025年度の運用資産利回り(2.43\%)で固定する。176.9兆円×2.43\%＝年4.3兆円であり、2025年度の外貨建運用収入の実績(4.65兆円)と同じ程度である。
+外貨準備$F_t$は、財務省「外貨準備等の状況」の2026年6月末の外貨準備のうち「外貨」(証券と預金、1,090,515百万ドル)を外貨建ての額に固定し、同月末のドル円の相場で円にした額(176.9兆円)を基準として、VARで予測した名目実効為替レートで毎期円建ての額に換算し直す($F_t = F_{2026Q2} \times$名目実効為替レート$_{2026Q2}$÷名目実効為替レート$_t$)。金は利息を生まないため、ここでは政府の金融資産に含めない。利回り$r^{FX}$は、外国為替資金特別会計の2025年度の運用資産利回り(2.43\%)で固定する。176.9兆円×2.43\%＝年4.3兆円であり、2025年度の外貨建運用収入の実績(4.65兆円)と同じ程度である。
 
-残高と利回りを2026Q2時点の値で固定するのは、将来の値がずれても、利払い費への影響が大きくないためである。財投の貸付金の減少(毎年約3.7兆円)や、運用収益の積み増し、利回りの変化によるずれは、いずれも年0.1〜0.5兆円ほどで、名目GDP比では0.03〜0.08\%ほどである。また、固定した値は両シナリオで同じであるため、シナリオの差ではほぼ消える。限界として、外貨準備は主にドル建てだが名目実効為替レートは複数の通貨をまとめた指数であること、運用収益の積み増しと為替介入による残高の変化を表さないこと、米国の金利の変化を利回りに反映しないことがある。
+残高と利回りを2026Q2時点の値で固定するのは、将来の値がずれても、利払い費への影響が大きくないためである。財投の貸付金の減少(毎年約3.7兆円)や、運用収益の積み増し、利回りの変化によるネットの利払い費のずれは、いずれも年0.1〜0.5兆円ほどで、名目GDP比では0.03〜0.08\%ほどである。また、固定した値は両シナリオで同じであるため、シナリオの差ではほぼ消える。限界として、外貨準備は主にドル建てだが名目実効為替レートは複数の通貨をまとめた指数であること、運用収益の積み増しと為替介入による残高の変化を表さないこと、米国の金利の変化を利回りに反映しないことがある。
 
 \subsection{ネットの利払い費の内訳}
 
 \begin{table}[H]
-  \centering\footnotesize
+  \centering\footnotesize\renewcommand{\arraystretch}{0.9}% 11.10.5の見出しとともにp.95に収める
   \caption{ネットの利払い費の内訳(兆円)}\label{tab:interest-parts}
   \input{../results/report/forecast/interest_parts.tex}
 \end{table}
 
 \section{感度分析の場合ごとの結果}\label{sec:appendix-sensitivity}
 
-\ref{sec:sensitivity}節で述べた感度分析の場合ごとに、シナリオBの上乗せ分を表\ref{tab:sens-addon}に、図\ref{fig:sensitivity}の指標の値を表\ref{tab:sens-real-gdp}〜表\ref{tab:sens-tax-return}に示す。上乗せ分は、上乗せ分を変える場合(元の仮定、官の負担割合の低め・高め、官の投資を前の年度に厚くする場合)だけを示す。「VARだけで求めた債務残高」は、\ref{sec:robustness-budget}節で扱う場合である。
+\ref{sec:sensitivity}節で述べた感度分析の場合ごとのシナリオBの上乗せ分を表\ref{tab:sens-addon}に、図\ref{fig:sensitivity}の各指標の値を感度分析の場合ごとに並べたものを表\ref{tab:sens-real-gdp}〜表\ref{tab:sens-tax-return}に示す。上乗せ分は、上乗せ分を変える場合(元の仮定、官の投資負担割合の低め・高め、官の投資を前の年度に厚くする場合)だけを示す。「VARだけで求めた債務残高」は、\ref{sec:robustness-budget}節で扱ったものである。
 
 \begin{table}[H]
+  \vspace*{5.1\baselineskip}% このページの表2つを下げる
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{感度分析の場合ごとのシナリオBの上乗せ分(兆円)}\label{tab:sens-addon}
@@ -2112,6 +2128,7 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{2\baselineskip}% 上の表との間を空ける
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{実質GDPのシナリオの差(2032Q1、B÷A$-1$、\%)}\label{tab:sens-real-gdp}
@@ -2119,6 +2136,7 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{4.2\baselineskip}% このページの表2つを下げる
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{10年物国債の金利(2032Q1、\%)}\label{tab:sens-jgb10y}
@@ -2126,6 +2144,7 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{4\baselineskip}% 上の表との間を空ける
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{債務残高(2032Q1、兆円)}\label{tab:sens-debt}
@@ -2133,6 +2152,7 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{5.4\baselineskip}% このページの表2つを下げる
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{債務残高対GDP比(2032Q1、\%)}\label{tab:sens-debt-to-gdp}
@@ -2140,6 +2160,7 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{4\baselineskip}% 上の表との間を空ける
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{戦略分野に対応する業種の民間企業設備投資額のシナリオの差(2032Q1、B÷A$-1$、\%)}\label{tab:sens-capex}
@@ -2147,6 +2168,7 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{5.0\baselineskip}% このページの表2つを下げる
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{ネットの利払い費(2031年度、兆円)}\label{tab:sens-interest}
@@ -2154,6 +2176,7 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{4\baselineskip}% 上の表との間を空ける
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{ネットの利払い費の名目GDP比(2031年度、\%)}\label{tab:sens-interest-to-gdp}
@@ -2168,12 +2191,14 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 \end{table}
 
 \begin{table}[H]
+  \vspace*{2\baselineskip}% 上の表との間を空ける
   \centering\footnotesize
   \setlength{\tabcolsep}{3pt}
   \caption{税収として返ってきた割合(2031年度、\%)}\label{tab:sens-tax-return}
   \input{../results/report/sensitivity/tax_return_share_fy.tex}
 \end{table}
 
+\clearpage% 11.12節を新しいページから始める
 \section{10年物国債の金利の予測の外れ}\label{sec:appendix-jgb10y-bias}
 
 第\ref{ch:robustness}章で述べた、テスト期間の10年物国債の金利の予測の中央値と実績の差を、起点・期先ごとに表\ref{tab:jgb10y-bias}に示す。
@@ -2189,18 +2214,21 @@ $\phi$は1年間に借り換える割合であり、2026年度の国債発行計
 第\ref{ch:robustness}章で述べた、テスト期間の起点ごとの、予測の終点(2026Q2)までの要因ごとの寄与を、実質GDPは表\ref{tab:drivers-real-gdp}に、債務残高は表\ref{tab:drivers-debt}に示す。値は自然対数の100倍で、将来の誤差を0にした経路のパラメータの組についての平均である。ほかの変数のラグは、変数ごとの寄与を合計した1行にまとめた。主な係数(ラグについての和)の平均と90\%区間は表\ref{tab:driver-coefficients}に示す。
 
 \begin{table}[H]
+  \vspace*{5\baselineskip}% このページの表2つを下げる
   \centering\small
   \caption{実質GDPの予測の変化の要因ごとの寄与}\label{tab:drivers-real-gdp}
   \input{../results/report/validate/drivers_real_gdp.tex}
 \end{table}
 
 \begin{table}[H]
+  \vspace*{4\baselineskip}% 上の表との間を空ける
   \centering\small
   \caption{債務残高の予測の変化の要因ごとの寄与}\label{tab:drivers-debt}
   \input{../results/report/validate/drivers_debt.tex}
 \end{table}
 
 \begin{table}[H]
+  \vspace*{7.1\baselineskip}% この表をページの上下の中央に置く
   \centering\small
   \caption{テスト期間の起点ごとの主な係数の平均と90\%区間}\label{tab:driver-coefficients}
   \input{../results/report/validate/driver_coefficients.tex}

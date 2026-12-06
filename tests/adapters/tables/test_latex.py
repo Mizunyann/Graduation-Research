@@ -134,10 +134,10 @@ def test_row_groups_put_group_heading_rows(tmp_path):
     write_latex(table, path, {"x": 1}, row_groups="要因")
     assert read(path)[4:-2] == [
         r"定数項 & 1.0 \\",
-        r"ラグ &  \\",
+        r"\multicolumn{2}{l}{ラグ} \\",
         r"\hspace*{1\zw}a & 2.0 \\",
         r"\hspace*{1\zw}b & 3.0 \\",
-        r"外生 &  \\",
+        r"\multicolumn{2}{l}{外生} \\",
         r"\hspace*{1\zw}c & 4.0 \\",
         r"合計 & 10.0 \\",
     ]
