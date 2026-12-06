@@ -113,6 +113,14 @@ def fiscal_year_amounts(sources: Mapping[str, DataSource]) -> pd.Series:
     return (science + energy).rename("industry_spending")
 
 
+def science_budget(sources: Mapping[str, DataSource]) -> float:
+    """最後の年度(2026年度)の科学技術振興費(兆円)。
+
+    感度分析の「補正予算があった場合」(Research-Spec.md 5章 感度分析の4.)で、倍率を掛ける元の額。
+    """
+    return float(science_amounts(sources)[LAST_YEAR]) * TRILLION_PER_THOUSAND_YEN
+
+
 def science_amounts(sources: Mapping[str, DataSource]) -> pd.Series:
     """科学技術振興費(千円)。決算は第20表、2025・2026年度は予定経費要求書から。"""
     t20 = sources[STATS_SOURCE].load("t20")[SCIENCE]

@@ -55,7 +55,7 @@ from adapters.plots.timeseries import plot_panels
 from adapters.tables.latex import write_latex
 from adapters.transforms.model_form import dummy_series, log100
 from adapters.transforms.seasonal import x13
-from adapters.variables.treatment.industry_spending import science_amounts
+from adapters.variables.treatment.industry_spending import science_budget
 from application import describe, fetch, forecast, preprocess, report, scenarios, sensitivity, validate
 from application.ports import DataSource
 from core.dummies import DUMMIES
@@ -278,12 +278,6 @@ def run_forecast(config: RunConfig, args: argparse.Namespace) -> None:
     )
 
 
-SCIENCE_BUDGET_YEAR = 2026
-"""補正予算があった場合に当初予算へ倍率を掛ける年度(5章の感度分析の4.)。"""
-THOUSAND_YEN_TO_TRILLION = 1e-9
-"""千円を兆円にする倍率。"""
-
-
 def run_sensitivity(config: RunConfig, args: argparse.Namespace) -> None:
     forecast_dir = config.paths.results / "forecast"
     out = config.paths.results / "sensitivity"
@@ -312,7 +306,7 @@ def run_sensitivity(config: RunConfig, args: argparse.Namespace) -> None:
         elasticity_record=scenarios_io.read_tax_elasticity(scenarios_dir),
         data=read_model(config.paths.processed),
         settings=_sensitivity_settings(config),
-        science_budget=float(science_amounts(source_map)[SCIENCE_BUDGET_YEAR]) * THOUSAND_YEN_TO_TRILLION,
+        science_budget=science_budget(source_map),
         input_hashes={name: forecast_io.sha256(path) for name, path in inputs.items()},
         log100=log100,
         dummy_series=dummy_series,

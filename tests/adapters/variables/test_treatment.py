@@ -8,6 +8,7 @@ from adapters.variables.treatment.industry_spending import (
     LAST_YEAR,
     IndustrySpending,
     fiscal_year_amounts,
+    science_budget,
 )
 from adapters.variables.treatment.public_investment import PublicInvestment
 from core.period import quarters
@@ -86,6 +87,11 @@ def test_annual_amounts_switch_from_table8_to_table9():
     # 2025年度：当初の要求額＋補正の差引額。2026年度：当初の要求額(補正は該当なし)
     assert amounts[2025] == 2000 + 500 + 30
     assert amounts[2026] == 1400 + 500 + 30
+
+
+def test_science_budget_is_last_year_science_in_trillion_yen():
+    # 2026年度の科学技術振興費(当初の要求額＋補正の差引額。ここでは補正は該当なし)を兆円で
+    assert science_budget(sources()) == pytest.approx(1400 * 1e-9)
 
 
 def test_history_spreads_each_fiscal_year_over_four_quarters():

@@ -314,7 +314,7 @@
       - 場合は次の12通り(名前は結果を書くフォルダの名前)。
         - shares_low・shares_high：官の負担割合の低め・高め(Research-Spec.md 5章の感度分析の1.・2.)。
         - front_loaded：官の投資を前の年度に厚くする場合(同じく3.)。
-        - supplementary_0.284・supplementary_0.898：2026年度に科学技術振興費の補正予算があった場合(同じく4.)。2026年度の当初予算(main.py が処置変数のプラグインの関数で読む)に倍率を掛けた額の4分の1を、2026Q2〜2027Q1 の産業向け政府支出に足す。2026Q2 の値は、処置変数のプラグインが2026年度の水準とする値(levels)と、予測の最初のラグに用いる推定の結果の過去の値(with_history)の両方を替える。
+        - supplementary_0.284・supplementary_0.898：2026年度に科学技術振興費の補正予算があった場合(同じく4.)。2026年度の当初予算(処置変数のプラグイン industry_spending.py の science_budget が兆円で返し、main.py が渡す)に倍率を掛けた額の4分の1を、2026Q2〜2027Q1 の産業向け政府支出に足す。2026Q2 の値は、処置変数のプラグインが2026年度の水準とする値(levels)と、予測の最初のラグに用いる推定の結果の過去の値(with_history)の両方を替える。
         - elasticity_1.2・elasticity_1・elasticity_low・elasticity_high：税収弾性値を、比べる値(1.2と1.0)と、推定値の信頼区間の両端にした場合(Research-Spec.md 7.6節)。推定した e0 と e1 の比を保ったまま、合計をその値にする。
         - var_only_debt：シナリオBの債務残高を予算の制約で置き換えない場合(付録。Research-Spec.md 7.6節「比べるために示すもの」)。この場合では、VARだけの差が大きくなる理由の確かめ(7.6節)の4つの表も書く(debt_drivers)。誤差を0にしたシナリオA・Bの経路の差の要因別の内訳(この場合の予測と同じ1期ごとの処理を通す。projection.py の decompose_scenarios)、推定期間の債務残高の式の項の時期別の平均と、産業向け政府支出の係数の年ごとの寄与・時期を外して求め直した係数(history_terms と coefficient_summary)である。式は core の drivers.py、時期は timeline.py にあり、ここでは呼ぶ順番と表の組み立てだけを受け持つ。推定期間の行列を作り直すため、main.py から model.csv を受け取る。
         - no_clip_in_var・same_holdings_as_a：日銀保有割合を VAR の中で切り詰めない場合と、シナリオBでも日銀の保有額をAと同じとする場合(Research-Spec.md 7.4.4節)。
