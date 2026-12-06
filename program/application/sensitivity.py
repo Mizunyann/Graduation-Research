@@ -355,7 +355,7 @@ DEBT_TERMS = "debt_terms"
 YEARLY_CONTRIBUTIONS = "yearly_contributions"
 REFIT = "refit"
 DRIVER_TABLES = (DRIVERS, DEBT_TERMS, YEARLY_CONTRIBUTIONS, REFIT)
-"""VARだけの差が大きくなる理由の確かめの表の名前(7.6節の1.〜3.。3.は年ごとの寄与と求め直した係数の2つ)。"""
+"""VARだけの差が大きくなる理由の確かめの表の名前(7.6節「VARだけの差が大きくなる理由の確かめ」の1.〜3.。3.は年ごとの寄与と求め直した係数の2つ)。"""
 POSTERIOR_MEAN = "posterior_mean"
 FULL_PERIOD = "full"
 BENCHMARK = "benchmark"

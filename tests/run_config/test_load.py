@@ -49,7 +49,7 @@ def test_rejects_invalid_values(tmp_path, old, new):
 @pytest.mark.parametrize("value", ["0", "1.5", "true"])
 def test_rejects_non_positive_integer_mcmc_counts(tmp_path, value):
     # [mcmc.validate] の chains だけを替える
-    old = "[mcmc.validate]  # 検証(4章)。140回回すため、組を減らせるように本番と分けておく\nchains = 4"
+    old = "[mcmc.validate]  # 検証(4章)。選定期間の140回とテスト期間の5回を推定するため、組を減らせるように本番と分けておく\nchains = 4"
     new = old.replace("chains = 4", f"chains = {value}")
     with pytest.raises(ValueError):
         _load_with(tmp_path, old, new)

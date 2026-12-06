@@ -7,10 +7,10 @@ processed = "data/processed"
 scenarios = "data/scenarios"
 results = "results"
 
-# MCMC の設定(Research-Spec.md 7.4.3、7.4.4)。値は仮のもので、C-4 で時間などを確かめてから決める。
+# MCMC の設定(Research-Spec.md 7.4.3、7.4.4)。
 # 取り出す組の数は chains × draws。将来の誤差の種も seed から作る。
 # 種の値そのものに意味はないが、検証と本番の乱数の流れが重ならないように別の値にする。
-[mcmc.validate]  # 検証(4章)。140回回すため、組を減らせるように本番と分けておく
+[mcmc.validate]  # 検証(4章)。選定期間の140回とテスト期間の5回を推定するため、組を減らせるように本番と分けておく
 chains = 4
 draws = 3000
 tune = 1000
