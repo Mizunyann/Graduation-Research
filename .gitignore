@@ -6,9 +6,6 @@ __pycache__/
 # Virtual Environment
 .venv/
 
-# Reference objects
-Reference/*
-
 # LaTeX build output
 build/
 
